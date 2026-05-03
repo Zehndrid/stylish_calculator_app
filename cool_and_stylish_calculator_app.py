@@ -18,6 +18,9 @@ class BaseMathOperations:
     # Divide numbers
     def divide(self, num1, num2):
         if num2 == 0:
+            # Manually trigger a ZeroDivisionError if the user tries to divide by zero
+            raise ZeroDivisionError("System Error: Dividing by zero destroys the universe.")
+        return num1 / num2
 
         
 
