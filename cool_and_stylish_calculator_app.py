@@ -14,6 +14,11 @@ class BaseMathOperations:
     # Multiply numbers
     def multiply(self, num1, num2):
         return num1 * num2
+    
+    # Divide numbers
+    def divide(self, num1, num2):
+        if num2 == 0:
+
         
 
 
