@@ -6,6 +6,11 @@ class BaseMathOperations:
     # Add numbers
     def add(self, num1, num2):
         return num1 + num2
+    
+    # Subtract numbers
+    def subtract(self, num1, num2):
+        return num1 - num2
+
 
     
 
