@@ -10,6 +10,12 @@ class BaseMathOperations:
     # Subtract numbers
     def subtract(self, num1, num2):
         return num1 - num2
+    
+    # Multiply numbers
+    def multiply(self, num1, num2):
+        return num1 * num2
+        
+
 
 
     
