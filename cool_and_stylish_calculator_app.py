@@ -108,7 +108,16 @@ class TerminalCalculator(BaseMathOperations):
                 print("Shutting down...")
                 time.sleep(1)
                 break
-                
+# Execute the program
+if __name__ == "__main__":
+    try:
+        # Instantiate the child class and start the app
+        app = TerminalCalculator()
+        app.run_app()
+    except KeyboardInterrupt:
+        # Maangas na feature: Safely catch if the user presses Ctrl+C to force quit
+        print("\n\n[!] Force quit detected. Thank you!")
+
 
 
 
