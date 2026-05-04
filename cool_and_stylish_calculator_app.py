@@ -100,6 +100,16 @@ class TerminalCalculator(BaseMathOperations):
                 
             print("-" * 39)
 
+             # Ask if the user wants to try again
+            retry = input("Do you want to calculate again? (yes/no): ").strip().lower()
+            
+            if retry != 'yes' and retry != 'y':
+                print("\nThank you!")
+                print("Shutting down...")
+                time.sleep(1)
+                break
+                
+
 
 
 
