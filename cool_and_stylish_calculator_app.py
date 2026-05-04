@@ -68,6 +68,30 @@ class TerminalCalculator(BaseMathOperations):
             
             print("-" * 39)
 
+             # Execute the math operation using Exception Handling
+            try:
+                # Simulate processing time for a cool UX effect
+                print("Calculating...")
+                time.sleep(0.5) 
+                
+                if operation_choice == '1':
+                    result = self.add(first_num, second_num)
+                    print(f"Result: {first_num} + {second_num} = {result}")
+                    
+                elif operation_choice == '2':
+                    result = self.subtract(first_num, second_num)
+                    print(f"Result: {first_num} - {second_num} = {result}")
+                    
+                elif operation_choice == '3':
+                    result = self.multiply(first_num, second_num)
+                    print(f"Result: {first_num} * {second_num} = {result}")
+                    
+                elif operation_choice == '4':
+                    # This might trigger the ZeroDivisionError from the parent class
+                    result = self.divide(first_num, second_num)
+                    print(f"Result: {first_num} / {second_num} = {result}")
+
+
 
 
         
