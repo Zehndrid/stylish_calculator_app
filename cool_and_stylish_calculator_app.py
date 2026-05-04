@@ -33,6 +33,16 @@ class TerminalCalculator(BaseMathOperations):
 
     # Safely ask the user for a number and handle invalid text input
     def get_valid_number(self, prompt):
+        while True:
+            try:
+                # Attempt to convert user input to a float
+                user_input = float(input(prompt))
+                return user_input
+            except ValueError:
+                # Catch the error if they type letters or symbols instead of a number
+                print("[!] Invalid input. Please enter a real number.\n")
+
+
 
 
 
