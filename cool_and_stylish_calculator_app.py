@@ -62,6 +62,13 @@ class TerminalCalculator(BaseMathOperations):
                 
             print("-" * 39)
 
+             # Use our custom method to safely get two numbers
+            first_num = self.get_valid_number("Enter the first number: ")
+            second_num = self.get_valid_number("Enter the second number: ")
+            
+            print("-" * 39)
+
+
 
         
 
