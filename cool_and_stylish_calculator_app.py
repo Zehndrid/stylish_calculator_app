@@ -31,6 +31,10 @@ class TerminalCalculator(BaseMathOperations):
         print("      /// TERMINAL CALCULATOR ///      ")
         print("=======================================")
 
+    # Safely ask the user for a number and handle invalid text input
+    def get_valid_number(self, prompt):
+
+
 
 
         
