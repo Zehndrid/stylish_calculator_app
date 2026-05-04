@@ -25,6 +25,13 @@ class BaseMathOperations:
 # Child Class: Inherits from BaseMathOperations and handles the App UI/Exceptions
 class TerminalCalculator(BaseMathOperations):
 
+    # Display a cool ASCII banner for the "maangas" factor
+    def display_banner(self):
+        print("=======================================")
+        print("      /// TERMINAL CALCULATOR ///      ")
+        print("=======================================")
+
+
 
         
 
