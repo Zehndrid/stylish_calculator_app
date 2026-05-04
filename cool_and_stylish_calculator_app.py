@@ -91,6 +91,18 @@ class TerminalCalculator(BaseMathOperations):
                     result = self.divide(first_num, second_num)
                     print(f"Result: {first_num} / {second_num} = {result}")
 
+            except ZeroDivisionError as error_message:
+                # Catch the divide-by-zero error gracefully
+                print(f"[!] {error_message}")
+            except Exception as e:
+                # Catch any other unexpected system errors
+                print(f"[!] An unexpected error occurred: {e}")
+                
+            print("-" * 39)
+
+
+
+
 
 
 
