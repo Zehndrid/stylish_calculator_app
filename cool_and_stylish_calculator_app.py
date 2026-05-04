@@ -42,6 +42,11 @@ class TerminalCalculator(BaseMathOperations):
                 # Catch the error if they type letters or symbols instead of a number
                 print("[!] Invalid input. Please enter a real number.\n")
 
+    # The main loop that runs the application
+    def run_app(self):
+        self.display_banner()
+
+
 
 
 
