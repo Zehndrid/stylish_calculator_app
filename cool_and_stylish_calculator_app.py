@@ -46,6 +46,25 @@ class TerminalCalculator(BaseMathOperations):
     def run_app(self):
         self.display_banner()
 
+        while True:
+            print("\n[Available Operations]")
+            print("[1] Addition (+)")
+            print("[2] Subtraction (-)")
+            print("[3] Multiplication (*)")
+            print("[4] Division (/)")
+            
+            operation_choice = input("\nSelect operation (1/2/3/4): ").strip()
+            
+            # Check if the user chose a valid menu option
+            if operation_choice not in ['1', '2', '3', '4']:
+                print("[!] Invalid choice. Please select 1, 2, 3, or 4.")
+                continue
+                
+            print("-" * 39)
+
+
+        
+
 
 
 
