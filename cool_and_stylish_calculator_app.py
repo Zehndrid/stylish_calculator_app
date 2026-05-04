@@ -22,6 +22,10 @@ class BaseMathOperations:
             raise ZeroDivisionError("System Error: Dividing by zero destroys the universe.")
         return num1 / num2
 
+# Child Class: Inherits from BaseMathOperations and handles the App UI/Exceptions
+class TerminalCalculator(BaseMathOperations):
+
+
         
 
 
